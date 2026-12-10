@@ -3,7 +3,7 @@
 
 Name:           qwinblowsdecorations
 Version:        0.1.7
-Release:        12.%{shortcommit}%{?dist}
+Release:        13.%{shortcommit}%{?dist}
 Summary:        Qt decoration plugin implementing Windows-like client-side decorations
 
 License:        LGPL-2.1-or-later
